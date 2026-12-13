@@ -6,8 +6,8 @@
 
 ## Links
 
-- Solution URL: [Github](https://github.com/Jojo25011990/base-apparel-react)
-- Live Site URL: [Github Pages](https://jojo25011990.github.io/base-apparel-react/)
+- Solution URL: [Github](https://github.com/Jojo25011990/base-apparel-soon-react)
+- Live Site URL: [Github Pages](https://jojo25011990.github.io/base-apparel-soon-react/)
 
 ## Built with
 

@@ -4,6 +4,6 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-	base: "/base-apparel-react/",
+	base: "/base-apparel-soon-react/",
 	plugins: [react(), tailwindcss()],
 });
