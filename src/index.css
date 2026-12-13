@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+@import "tailwindcss";
+@theme {
+	/* Colors | Font Family */
+	--font-josefin: "Josefin Sans", sans-serif;
+
+	--color-primary: #ce9898;
+	--color-secondary: #f96464;
+	--color-tertiary: #423a3a;
+	/* End of Colors | Font Family */
+}
